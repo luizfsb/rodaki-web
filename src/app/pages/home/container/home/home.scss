@@ -1,0 +1,260 @@
+.presentation-container {
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 1rem;
+
+    img {
+        width: 34rem;
+    }
+}
+
+.presentation-text {
+    display: flex; 
+    flex-direction: column; 
+    align-items: start; 
+    justify-content: center; 
+    gap: 2rem;
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    p {
+        width: 50rem; 
+        font-size: 1.4rem; 
+        text-align: start;
+    }
+}
+
+.btn-container {
+    display: flex; 
+    gap: 2rem;
+}
+
+button.station.mat-mdc-unelevated-button {
+  color: var( --color-tertiary);
+  background: var( --gradient-brand);
+  border-radius: 10px;
+  --mat-button-filled-container-shape: 10px;
+  --mat-button-filled-label-text-color: var( --color-tertiary);
+}
+
+button.plans.mat-mdc-unelevated-button {
+    border-radius: 10px;
+    color: var(--color-black);
+    background: var( --color-tertiary);
+    border: 1px solid var(--color-light-gray);
+}
+
+.about-container {
+    padding: 3rem 0; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 3rem;
+}
+
+.title-container {
+    text-align: center;
+
+    h2 {
+        font-weight: 600;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+}
+
+.icon-container {
+    display: flex; 
+    justify-content: center; 
+    gap: 5rem;
+}
+
+.icon-data {
+    display: flex; 
+    align-items: center; 
+    gap: 0.5rem;
+}
+
+.icon-data-text {
+    display: flex; 
+    flex-direction: column;
+
+    span {
+        font-weight: 500; 
+        font-size: 0.9rem;
+    }
+
+    p {
+        font-size: 0.8rem;
+    }
+}
+
+.icon-location {
+    background-color: #1591DC; 
+    height: 39px; 
+    width: 45px; 
+    border-radius: 12px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+
+.icon-money {
+    background-color: #4ADD82; 
+    height: 39px; 
+    width: 45px; 
+    border-radius: 12px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+
+.icon-lock {
+    background-color: #3DC2EC; 
+    height: 39px; 
+    width: 45px; 
+    border-radius: 12px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+
+.card-container {
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 5rem; 
+}
+
+
+.card-bike {
+    width: 26rem;
+    height: 26rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    mat-card-title {
+        font-size: 0.9rem; 
+        font-weight: 500; 
+        color: var(--color-black); 
+        background-color: #75eda3; 
+        border-radius: 15px; 
+        padding: 0 1rem;
+    }
+
+    mat-divider {
+        margin: 0 1rem;
+    }
+
+    span {
+        font-size: 0.9rem; 
+        font-weight: 500;
+    }
+
+    p {
+        font-size: 0.8rem;
+        color: var(--color-gray);
+    }
+
+}
+
+.bike-card-img {
+    height: auto; 
+    width: 300px; 
+    align-self: center;
+}
+
+.scooter-card-img {
+    height: 300px;
+    width: auto; 
+    align-self: center;
+}
+
+.card-footer {
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card-scooter {
+    align-self: flex-end;
+    width: 26rem;
+    height: 26rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--color-blue-dark);
+    color: var(--color-tertiary);
+
+    mat-card-title {
+        font-size: 0.9rem; 
+        font-weight: 500; 
+        color: var(--color-black); 
+        background-color: #75eda3; 
+        border-radius: 15px; 
+        padding: 0 1rem;
+    }
+
+    mat-divider {
+        margin: 0 1rem;
+    }
+
+    span {
+        font-size: 0.9rem; 
+        font-weight: 500;
+    }
+
+    p {
+        font-size: 0.8rem;
+        color: var(--color-gray);
+    }
+}
+
+.sponsor-container {
+    padding: 2rem;  
+    background-color: #F2F2F2; 
+    display: flex; 
+    justify-content: center; 
+    flex-direction: column; 
+    align-items: center;
+
+    h3 {
+        font-weight: 600;
+    }
+}
+
+.sponsor-data {
+    display: flex; 
+    gap: 4rem; 
+    margin: 1rem;
+
+    mat-card {
+        display: flex; 
+        flex-direction: row; 
+        align-items: center; 
+        justify-content: center; 
+        gap:0.5rem; 
+        padding: 1rem 2rem;
+
+        span {
+            font-size: 1rem;
+        }
+    }
+}
+
+.icon-flight {
+    color: #1591DC;
+}
+
+.icon-cart {
+    color: #4ADD82;
+}
+
+.icon-memory {
+    color: coral;
+}
+
+

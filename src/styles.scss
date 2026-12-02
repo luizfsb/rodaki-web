@@ -1,0 +1,109 @@
+// Include theming for Angular Material with `mat.theme()`.
+// This Sass mixin will define CSS variables that are used for styling Angular Material
+// components according to the Material 3 design spec.
+// Learn more about theming and how to use it for your application's
+// custom components at https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}
+
+:root {
+  --color-primary: #0083fe;
+  --color-secondary: #00fff0;
+  --color-tertiary: #ffffff;
+  --color-blue-dark: #0b132b;
+  --color-light-gray: #d8d8d8;
+  --color-black: #1a1b1f;
+  --color-gray: #8e929a;
+  --gradient-brand: linear-gradient(to right, #0083fe, #00fff0);
+
+}
+
+body {
+  color-scheme: light;
+  background-color: var(--color-tertiary);
+  color: var(--color-black);
+  font: var(--mat-sys-body-medium);
+  margin: 0;
+  height: 100%;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+.background-gradient {
+    background-color: #f8fafc;
+    background-image:
+        radial-gradient(circle at 80% 25%, rgba(37, 99, 235, 0.16) 0%, transparent 50%),
+        radial-gradient(circle at 15% 85%, rgba(14, 165, 233, 0.12) 0%, transparent 45%),
+        linear-gradient(135deg, #ffffff 0%, #eff6ff 55%, #dbeafe 100%);
+        padding: 4rem 0;
+}
+
+.text-gradient {
+  display: inline-block;
+  line-height: 1.2;      
+  font-weight: 800;
+  background: linear-gradient(to right, #0083fe, #00fff0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent; 
+}
+
+.logo {
+    display: flex; 
+    align-items: center; 
+    gap: 1rem;
+    
+    mat-icon {
+        color: var(--color-tertiary);
+        background: #00fff0;
+        background: -webkit-linear-gradient(to right, #0083fe, #00fff0);
+        background: linear-gradient(to right, #0083fe, #00fff0); 
+
+        padding: 0.4rem;
+        border-radius: 12px;
+    }
+
+    p {
+        font-weight: 600;
+        font-size: 1.4rem !important;
+    }
+
+}
+
+.logo-footer {
+    display: flex; 
+    align-items: center; 
+    gap: 1rem;
+    
+    mat-icon {
+        color: var(--color-tertiary);
+        background: #00fff0;
+        background: -webkit-linear-gradient(to right, #0083fe, #00fff0);
+        background: linear-gradient(to right, #0083fe, #00fff0); 
+
+        padding: 0.4rem;
+        border-radius: 12px;
+    }
+
+    p {
+        font-weight: 600;
+        font-size: 1.4rem !important;
+        color: var(--color-tertiary) !important;
+    }
+}
