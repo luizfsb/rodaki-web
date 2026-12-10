@@ -1,44 +1,45 @@
 footer {
-    background-color: var(--color-blue-dark);
-    color: var(--color-tertiary);
-    padding: 2rem; 
-    display: flex; 
-    flex-direction: column;
+  background-color: var(--color-blue-dark);
+  color: var(--color-tertiary);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
 }
 
 .footer-data {
-    display: flex; 
-    justify-content: space-around; 
-    align-items: flex-start;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
 }
 
 .company {
-    display: flex; 
-    flex-direction: column; 
-    gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 
-    p {
-        width: 24rem; 
-    }
+  p {
+    width: 24rem;
+  }
 }
 
-.navigation, .contact  {
-    display: flex; 
-    flex-direction: column; 
-    gap: 0.2rem;
+.navigation,
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
 }
 
 a {
-    text-decoration: none; 
-    color: var(--text-gray);
+  text-decoration: none;
+  color: var(--color-gray);
 }
 
 p {
-    color: var(--text-gray);
+  color: var(--color-gray);
 }
 
 .rights {
-    align-self: center; 
-    margin-top: 2rem;
-    font-size: 0.7rem;
+  align-self: center;
+  margin-top: 2rem;
+  font-size: 0.7rem;
 }

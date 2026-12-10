@@ -1,0 +1,65 @@
+@if (error()) {
+  <app-error-feedback></app-error-feedback>
+} @else {
+  <div class="map-page">
+    <div class="search-overlay">
+      <mat-form-field class="search-field" appearance="outline" subscriptSizing="dynamic">
+        <mat-icon matPrefix>search</mat-icon>
+        <input matInput placeholder="Busque estações ou bairro" [formControl]="searchControl" />
+      </mat-form-field>
+    </div>
+    @if (loading()) {
+      <div style="display: flex; align-items: center; justify-content: center; height: 100vh">
+        <mat-spinner [diameter]="30" [strokeWidth]="3"></mat-spinner>
+      </div>
+    } @else {
+      <app-station-map
+        class="map-container"
+        [locationStationSelected]="locationStationSelected"
+        [stationSelect]="stationSelect"
+        [stationList]="stationList"
+        [zoom]="zoom"
+        (stationSelectWithPin)="selectedStation($event)"
+      >
+      </app-station-map>
+
+      <div class="cards-overlay">
+        <div class="stations-scroll">
+          @for (station of stationList; track station.stationId) {
+            <mat-card
+              [id]="'station-card-' + station.stationId"
+              [class]="
+                stationSelect?.stationId === station?.stationId
+                  ? 'station-card-select'
+                  : 'station-card'
+              "
+              (click)="selectedStation({ station: station, scrollMove: false })"
+            >
+              <div>
+                <span class="station-name">{{ station?.stationName }}</span>
+                <p class="station-address">
+                  {{ station?.stationDistrict }} - {{ station?.stationAddress }}
+                </p>
+              </div>
+              <div class="badges">
+                <div class="badge bike">
+                  <mat-icon>pedal_bike</mat-icon>
+                  <span>{{ station?.qtdBike }}</span>
+                </div>
+                <div class="badge scooter">
+                  <mat-icon>scooter</mat-icon>
+                  <span>{{ station?.qtdScooter }}</span>
+                </div>
+              </div>
+            </mat-card>
+          } @empty {
+            <mat-card class="station-card-empty">
+              <mat-icon>search_off</mat-icon>
+              <span>Nenhuma estação encontrada</span>
+            </mat-card>
+          }
+        </div>
+      </div>
+    }
+  </div>
+}

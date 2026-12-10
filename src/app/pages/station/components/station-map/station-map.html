@@ -1,0 +1,22 @@
+<google-map height="100%" width="100%" [center]="center" [zoom]="zoom" [options]="options">
+  @for (station of stationList; track station.stationId) {
+    <div style="display: none">
+      <div
+        #iconPin
+        [class]="
+          stationSelect?.stationId === station.stationId || stationSelect === station
+            ? 'logo-black'
+            : 'logo'
+        "
+      >
+        <mat-icon>bike_scooter</mat-icon>
+      </div>
+    </div>
+    <map-advanced-marker
+      [position]="{ lat: station.positionLat, lng: station.positionLng }"
+      (mapClick)="selectedPin({ station: station, scrollMove: true })"
+      [content]="iconPin"
+    >
+    </map-advanced-marker>
+  }
+</google-map>
